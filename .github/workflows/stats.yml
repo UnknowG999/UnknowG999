@@ -26,15 +26,13 @@ jobs:
         env:
           GH_USER: UnknowG999
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python scripts/stats.py
-          python scripts/work.py
+        run: python scripts/stats.py
 
       - name: Commit if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/work.svg
+          git add assets/stats.svg
           if git diff --staged --quiet; then
             echo "no change"
           else

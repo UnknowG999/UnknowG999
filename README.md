@@ -25,19 +25,6 @@ I'm a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn 
 
 <img src="assets/rule.svg" width="100%" alt="" />
 
-## Selected work
-
-<div align="center">
-  <img src="assets/work.svg" width="100%" alt="Four projects: gold-10y, this portfolio, a food-ordering app in Angular and .NET, and PokerG — all with live stars and last-updated dates." />
-</div>
-
-- **[gold-10y](https://github.com/UnknowG999/gold-10y)** — a ten-year backtest of gold, gold miners and ten other assets you can play with.
-- **[UnknowG999.github.io](https://UnknowG999.github.io)** — the portfolio and résumé this profile links to.
-- **[project-soft-frontend](https://github.com/UnknowG999/project-soft-frontend)** · [backend](https://github.com/UnknowG999/project-soft-backend) — a food-ordering flow, Angular on ASP.NET Core.
-- **[PokerG](https://github.com/UnknowG999/PokerG)** — a Texas Hold'em table for two to six players.
-
-<img src="assets/rule.svg" width="100%" alt="" />
-
 ## Right now
 
 - Shipping small things end to end, instead of big things that never leave the repo.
