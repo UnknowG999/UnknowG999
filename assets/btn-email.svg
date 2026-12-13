@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="52" viewBox="0 0 252 52" role="img" aria-label="gtox069@gmail.com">
+  <defs>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10213C"/>
+      <stop offset="1" stop-color="#0A1526"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="250" height="50" rx="11" fill="url(#btn)" stroke="#22406B" stroke-width="1.2"/>
+  <g fill="none" stroke="#46D9F5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="18" width="19" height="14" rx="2.5"/>
+    <path d="M23 20.5 L31.5 26 L40 20.5"/>
+  </g>
+  <text x="54" y="31" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="14.5" fill="#DCE7F7">gtox069@gmail.com</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="52" viewBox="0 0 286 52" role="img" aria-label="UnknowG999.github.io">
+  <defs>
+    <linearGradient id="btn2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10213C"/>
+      <stop offset="1" stop-color="#0A1526"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="284" height="50" rx="11" fill="url(#btn2)" stroke="#22406B" stroke-width="1.2"/>
+  <g fill="none" stroke="#46D9F5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="31.5" cy="25" r="9.5"/>
+    <path d="M22 25 H41"/>
+    <path d="M31.5 15.5 C36 20 36 30 31.5 34.5 C27 30 27 20 31.5 15.5 Z"/>
+  </g>
+  <text x="52" y="31" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="14.5" fill="#DCE7F7">UnknowG999.github.io</text>
+</svg>

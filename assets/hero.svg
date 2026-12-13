@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="UnknowG999 — interface, server, firmware">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08101F"/>
+      <stop offset="0.5" stop-color="#050A14"/>
+      <stop offset="1" stop-color="#070D1B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.12" cy="0.05" r="0.85">
+      <stop offset="0" stop-color="#2E6BFF" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#2E6BFF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.92" cy="1" r="0.55">
+      <stop offset="0" stop-color="#46D9F5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#46D9F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E6BFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#46D9F5" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#CFDDFF"/>
+      <stop offset="1" stop-color="#7FB0FF"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#0C1730"/>
+      <stop offset="1" stop-color="#080F1E"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 0H34M0 0V34" stroke="#13223A" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="maskGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1200" height="380" fill="url(#maskGrad)"/></mask>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#sky)"/>
+  <rect width="1200" height="380" fill="url(#grid)" mask="url(#fade)"/>
+  <rect width="1200" height="380" fill="url(#glow)"/>
+  <rect width="1200" height="380" fill="url(#glowR)"/>
+
+  <!-- left: identity -->
+  <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace">
+    <text x="64" y="98" fill="#4C6B94" font-size="15" letter-spacing="1.2">unknowg999@cedt:~$ whoami</text>
+  </g>
+
+  <text x="62" y="176" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="800"
+        font-size="64" letter-spacing="-2" fill="url(#nameGrad)">UnknowG999</text>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" fill="#9CB0CB">
+    <text x="64" y="222">I build the whole thing: the interface, the server,</text>
+    <text x="64" y="250">and the firmware that talks to the hardware.</text>
+  </g>
+
+  <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="13.5" fill="#6E8CB4" letter-spacing="0.6">
+    <circle cx="68" cy="300" r="4" fill="#46D9F5"/>
+    <text x="84" y="305">BANGKOK, THAILAND</text>
+    <rect x="238" y="284" width="1" height="22" fill="#21405F"/>
+    <text x="258" y="305">CEDT · CHULALONGKORN UNIVERSITY</text>
+  </g>
+
+  <!-- right: build log -->
+  <g>
+    <rect x="700" y="76" width="436" height="228" rx="14" fill="url(#panelGrad)" stroke="#1B3358" stroke-width="1.2"/>
+    <path d="M700 116 H1136" stroke="#16273F" stroke-width="1"/>
+    <circle cx="724" cy="96" r="4.5" fill="#1E3A5F"/>
+    <circle cx="740" cy="96" r="4.5" fill="#1E3A5F"/>
+    <circle cx="756" cy="96" r="4.5" fill="#46D9F5" opacity="0.75"/>
+    <text x="1112" y="101" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#41617F">/dev/lab</text>
+
+    <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="15.5">
+      <text x="726" y="152" fill="#7FA6D8">~ $ <tspan fill="#DCE7F7">make ship</tspan></text>
+      <text x="726" y="184" fill="#4E6C93">web<tspan x="836">build</tspan><tspan x="962" fill="#46D9F5">ok</tspan><tspan x="1080" text-anchor="end" fill="#33506F">1.2s</tspan></text>
+      <text x="726" y="212" fill="#4E6C93">api<tspan x="836">build</tspan><tspan x="962" fill="#46D9F5">ok</tspan><tspan x="1080" text-anchor="end" fill="#33506F">0.8s</tspan></text>
+      <text x="726" y="240" fill="#4E6C93">firmware<tspan x="836">flash</tspan><tspan x="962" fill="#46D9F5">ok</tspan><tspan x="1080" text-anchor="end" fill="#33506F">0.4s</tspan></text>
+      <text x="726" y="268" fill="#4E6C93">deploy<tspan x="962" fill="#9FE8C8">live</tspan></text>
+    </g>
+    <rect x="726" y="280" width="9" height="15" fill="#6FA8FF">
+      <animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite" keyTimes="0;0.5;0.55;1"/>
+    </rect>
+  </g>
+
+  <rect x="0" y="377" width="1200" height="3" fill="url(#edge)"/>
+</svg>

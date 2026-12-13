@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="TypeScript, JavaScript, C# / .NET, C++, Python, Docker, Git">
+  <defs>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D1B32"/>
+      <stop offset="1" stop-color="#0A1424"/>
+    </linearGradient>
+  </defs>
+  <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="14">
+    <g>
+      <rect x="235" y="14" width="124" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="297" y="35" text-anchor="middle" fill="#A9C4E6">TypeScript</text>
+    </g>
+    <g>
+      <rect x="368" y="14" width="124" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="430" y="35" text-anchor="middle" fill="#A9C4E6">JavaScript</text>
+    </g>
+    <g>
+      <rect x="501" y="14" width="116" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="559" y="35" text-anchor="middle" fill="#A9C4E6">C# / .NET</text>
+    </g>
+    <g>
+      <rect x="626" y="14" width="66" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="659" y="35" text-anchor="middle" fill="#A9C4E6">C++</text>
+    </g>
+    <g>
+      <rect x="701" y="14" width="90" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="746" y="35" text-anchor="middle" fill="#A9C4E6">Python</text>
+    </g>
+    <g>
+      <rect x="800" y="14" width="90" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="845" y="35" text-anchor="middle" fill="#A9C4E6">Docker</text>
+    </g>
+    <g>
+      <rect x="899" y="14" width="66" height="32" rx="16" fill="url(#chip)" stroke="#1B3358"/>
+      <text x="932" y="35" text-anchor="middle" fill="#A9C4E6">Git</text>
+    </g>
+  </g>
+</svg>
