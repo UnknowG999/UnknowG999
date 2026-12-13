@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="UnknowG999 — interface, server, firmware">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Punyavee Phatthanapradit, CEDT at Chulalongkorn University. I build the whole thing: the interface, the server, and the firmware that talks to the hardware. Open to internships in Bangkok.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#08101F"/>
@@ -19,7 +19,7 @@
       <stop offset="0.5" stop-color="#46D9F5" stop-opacity="0.85"/>
       <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
       <stop offset="0.62" stop-color="#CFDDFF"/>
       <stop offset="1" stop-color="#7FB0FF"/>
@@ -44,23 +44,28 @@
   <rect width="1200" height="380" fill="url(#glowR)"/>
 
   <!-- left: identity -->
-  <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace">
-    <text x="64" y="98" fill="#4C6B94" font-size="15" letter-spacing="1.2">unknowg999@cedt:~$ whoami</text>
+  <text x="64" y="92" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace"
+        font-size="14.5" letter-spacing="1.2" fill="#4C6B94">unknowg999@cedt:~$ whoami</text>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="800"
+     font-size="52" letter-spacing="-1.6" fill="url(#nameGrad)">
+    <text x="62" y="146">Punyavee</text>
+    <text x="62" y="198">Phatthanapradit</text>
   </g>
 
-  <text x="62" y="176" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="800"
-        font-size="64" letter-spacing="-2" fill="url(#nameGrad)">UnknowG999</text>
-
-  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" fill="#9CB0CB">
-    <text x="64" y="222">I build the whole thing: the interface, the server,</text>
-    <text x="64" y="250">and the firmware that talks to the hardware.</text>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18.5" fill="#9CB0CB">
+    <text x="64" y="240">I build the whole thing: the interface, the server,</text>
+    <text x="64" y="265">and the firmware that talks to the hardware.</text>
   </g>
 
-  <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="13.5" fill="#6E8CB4" letter-spacing="0.6">
-    <circle cx="68" cy="300" r="4" fill="#46D9F5"/>
-    <text x="84" y="305">BANGKOK, THAILAND</text>
-    <rect x="238" y="284" width="1" height="22" fill="#21405F"/>
-    <text x="258" y="305">CEDT · CHULALONGKORN UNIVERSITY</text>
+  <g font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="13" fill="#6E8CB4" letter-spacing="0.6">
+    <rect x="62" y="288" width="184" height="26" rx="13" fill="#0B1F1A" stroke="#1E5B47"/>
+    <circle cx="78" cy="301" r="4" fill="#43D6A0">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="90" y="305.5" fill="#7FD3B4">open to internships</text>
+    <rect x="262" y="289" width="1" height="24" fill="#21405F"/>
+    <text x="280" y="305.5">BANGKOK, THAILAND</text>
   </g>
 
   <!-- right: build log -->

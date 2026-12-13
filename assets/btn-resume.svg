@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="52" viewBox="0 0 196 52" role="img" aria-label="Résumé">
+  <defs>
+    <linearGradient id="btn3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10213C"/>
+      <stop offset="1" stop-color="#0A1526"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="194" height="50" rx="11" fill="url(#btn3)" stroke="#22406B" stroke-width="1.2"/>
+  <g fill="none" stroke="#46D9F5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 17 h11 l6 6 v14 h-17 z"/>
+    <path d="M35 17 v6 h6"/>
+    <path d="M28 29 h11 M28 33 h8"/>
+  </g>
+  <text x="54" y="31" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace" font-size="14.5" fill="#DCE7F7">résumé</text>
+</svg>

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="UnknowG999 — I build the whole thing: the interface, the server, and the firmware that talks to the hardware." />
+  <img src="assets/hero.svg" width="100%" alt="Punyavee Phatthanapradit, CEDT at Chulalongkorn University — I build the interface, the server, and the firmware that talks to the hardware. Open to internships in Bangkok." />
 </div>
 
 <div align="center">
@@ -14,12 +14,27 @@ I'm a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn 
 <div align="center">
   <a href="mailto:gtox069@gmail.com"><img src="assets/btn-email.svg" height="46" alt="gtox069@gmail.com" /></a>
   &nbsp;
+  <a href="https://UnknowG999.github.io/resume/"><img src="assets/btn-resume.svg" height="46" alt="Résumé" /></a>
+  &nbsp;
   <a href="https://UnknowG999.github.io"><img src="assets/btn-portfolio.svg" height="46" alt="UnknowG999.github.io" /></a>
 </div>
 
 <div align="center">
   <img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, C# / .NET, C++, Python, Docker, Git" />
 </div>
+
+<img src="assets/rule.svg" width="100%" alt="" />
+
+## Selected work
+
+<div align="center">
+  <img src="assets/work.svg" width="100%" alt="Four projects: gold-10y, this portfolio, a food-ordering app in Angular and .NET, and PokerG — all with live stars and last-updated dates." />
+</div>
+
+- **[gold-10y](https://github.com/UnknowG999/gold-10y)** — a ten-year backtest of gold, gold miners and ten other assets you can play with.
+- **[UnknowG999.github.io](https://UnknowG999.github.io)** — the portfolio and résumé this profile links to.
+- **[project-soft-frontend](https://github.com/UnknowG999/project-soft-frontend)** · [backend](https://github.com/UnknowG999/project-soft-backend) — a food-ordering flow, Angular on ASP.NET Core.
+- **[PokerG](https://github.com/UnknowG999/PokerG)** — a Texas Hold'em table for two to six players.
 
 <img src="assets/rule.svg" width="100%" alt="" />
 
@@ -45,8 +60,15 @@ I'm a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn 
   <img width="100%" src="https://github-activity-graph.vercel.app/graph?username=UnknowG999&bg_color=0B1426&color=6FA8FF&line=2E6BFF&point=46D9F5&area_color=1B3358&area=true&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph" />
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UnknowG999/UnknowG999/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/UnknowG999/UnknowG999/output/snake-dark.svg" alt="A snake eating my contribution squares" />
+  </picture>
+</div>
+
 <img src="assets/rule.svg" width="100%" alt="" />
 
 <p align="center">
-  <sub>Always mid-build. The graphics here are plain SVG drawn by <code>scripts/stats.py</code>; the numbers strip refreshes every morning.</sub>
+  <sub>Always mid-build. The graphics here are plain SVG drawn by <code>scripts/</code>; the numbers refresh every morning.</sub>
 </p>
