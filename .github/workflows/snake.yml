@@ -20,7 +20,7 @@ jobs:
         with:
           github_user_name: UnknowG999
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=%232E6BFF
+            dist/snake-dark.svg?color_snake=%2346D9F5&color_dots=%230F1E33,%23163256,%231E4A7A,%232E6BFF,%2346D9F5&color_background=%230B1426
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
