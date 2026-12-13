@@ -34,8 +34,7 @@ I'm a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn 
 ## The receipts
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=UnknowG999&show_icons=true&include_all_commits=true&hide_border=true&disable_animations=true&cache_seconds=21600&bg_color=0B1426&title_color=6FA8FF&icon_color=46D9F5&text_color=A9BBD6&ring_color=2E6BFF&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UnknowG999&layout=compact&langs_count=7&size_weight=0.4&count_weight=0.6&hide_border=true&disable_animations=true&cache_seconds=21600&bg_color=0B1426&title_color=6FA8FF&text_color=A9BBD6" alt="Most used languages" />
+  <img src="assets/stats.svg" width="100%" alt="public repos, followers, stars, last push" />
 </div>
 
 <div align="center">
@@ -49,5 +48,5 @@ I'm a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn 
 <img src="assets/rule.svg" width="100%" alt="" />
 
 <p align="center">
-  <sub>Always mid-build. The banner is hand-drawn SVG; the numbers are live.</sub>
+  <sub>Always mid-build. The graphics here are plain SVG drawn by <code>scripts/stats.py</code>; the numbers strip refreshes every morning.</sub>
 </p>
